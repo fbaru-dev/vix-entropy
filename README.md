@@ -1,6 +1,12 @@
 # VIX Shannon Entropy Monitor
+##  [Fabio Baruffa](https://fabiobaruffa.com) — The Quantitative Edge
 
 Independent research extension for Market Regime Framework. Copy the files into the existing repository without replacing its existing modules. Append this documentation or link to it from the root README. Install the existing requirements and the additional dependencies:
+
+[![Blog](https://img.shields.io/badge/Blog-The%20Quantitative%20Edge-185FA5)](https://fabiobaruffa.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+## Installation
 
 ```bash
 pip install -r requirements.txt -r requirements-entropy.txt
