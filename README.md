@@ -9,7 +9,7 @@ Independent research extension for Market Regime Framework. Copy the files into 
 ## Installation
 
 ```bash
-pip install -r requirements.txt -r requirements-entropy.txt
+pip install -r requirements.txt
 python run_entropy_analysis.py
 ```
 
